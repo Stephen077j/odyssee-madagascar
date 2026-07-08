@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌍 Odyssée Madagascar — Voyages de luxe sur mesure
 
-## Getting Started
+Site vitrine premium pour un créateur de voyages de luxe. **Globe 3D interactif** pour
+explorer les destinations, scroll cinématique, carnet de voyage et demande de devis —
+niveau Awwwards.
 
-First, run the development server:
+> **Design** : luxe voyage — nuit océan `#0B1E2D`, sable `#EFE4D0`, lagon `#3A9D9D`,
+> couchant `#E08A3C`, or `#D9A441`.
+> **Stack** : Next.js 15 · React 19 · TypeScript strict · Tailwind CSS v4 · React Three Fiber ·
+> GSAP · Lenis · Framer Motion · Zustand · TanStack Query · React Hook Form + Zod.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## ✨ Aperçu
+
+**Fiche destination — hero cinématique plein écran (Allée des Baobabs) :**
+
+![Destination Allée des Baobabs](docs/screenshots/destination.png)
+
+**Accueil — le hero. Le globe 3D interactif (React Three Fiber) s'affiche en temps réel
+dans le navigateur (survolez pour révéler les destinations aux vraies coordonnées GPS) :**
+
+![Accueil Odyssée Madagascar](docs/screenshots/home.png)
+
+---
+
+## 🎬 Signatures premium
+
+- 🌍 **Globe 3D interactif** (React Three Fiber) — sphère océan + maillage géodésique,
+  6 marqueurs dorés placés aux **coordonnées GPS réelles** des destinations, rotation
+  automatique qui s'arrête au survol, étiquette flottante
+- 🎞️ **Fiches destination cinématiques** plein écran, dégradés de terroir, titres géants
+- 🧳 **Carnet de voyage** (Zustand persisté) — ajoutez des destinations, estimation en direct
+- ✉️ **Demande de devis** sur mesure (React Hook Form + Zod) avec référence générée
+- 📜 Scroll fluide (Lenis) + titres révélés ligne par ligne (GSAP ScrollTrigger)
+
+## 📄 Pages
+
+`/` Accueil (globe 3D) · `/destinations` les six destinations · `/destinations/[slug]`
+fiche cinématique · `/experiences` les expériences signatures · `/sur-mesure` carnet de
+voyage + devis.
+
+## 🗺️ Destinations (données réelles)
+
+Nosy Be · Tsingy de Bemaraha · Allée des Baobabs · Andasibe · Île Sainte-Marie · Massif de
+l'Isalo — chacune avec coordonnées GPS, temps forts, meilleure saison et tarif indicatif.
+
+## 🏗️ Architecture backend-ready
+
+```
+Composants → hooks (TanStack Query) → services/api.ts → mock JSON ⇄ Axios (REST)
+                                                         ↕
+                                     NEXT_PUBLIC_API_MODE = "mock" | "live"
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Bascule vers une vraie API sans toucher aux composants. Endpoints dans
+`src/services/endpoints.ts` (`GET /destinations`, `POST /quote-requests`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧑‍💻 Démarrage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install && npm run dev   # http://localhost:3000
+npm run build
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Joel Stephen** — Développeur Front-End & Créatif
+📧 bertin.andry@gmail.com · 🐙 [github.com/Stephen077j](https://github.com/Stephen077j)
