@@ -1,0 +1,6 @@
+[
+  { "id": "e1", "title": "Nuit sous les baobabs", "category": "Signature", "description": "Un dîner privatisé au pied des géants millénaires, table dressée dans le sable, sommelier et chef rien que pour vous.", "gradient": "linear-gradient(150deg,#e08a3c,#4a220e)" },
+  { "id": "e2", "title": "Baleines à bosse", "category": "Faune", "description": "Approche respectueuse en bateau privé des baleines à bosse à Sainte-Marie, accompagné d'un biologiste marin.", "gradient": "linear-gradient(150deg,#2f5a8a,#0b1e2d)" },
+  { "id": "e3", "title": "Survol des Tsingy", "category": "Aventure", "description": "Un vol en hélicoptère au-dessus de la cathédrale de pierre, suivi d'un pique-nique gastronomique sur un plateau isolé.", "gradient": "linear-gradient(150deg,#8a7a5a,#2e2418)" },
+  { "id": "e4", "title": "Retraite ylang-ylang", "category": "Bien-être", "description": "Deux jours de spa et de rituels aux huiles essentielles de Nosy Be, dans une villa privée face au lagon.", "gradient": "linear-gradient(150deg,#2e8b8b,#0b2e3a)" }
+]
